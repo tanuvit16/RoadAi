@@ -1,7 +1,8 @@
 // src/services/notificationApi.js
 // Fetches real-time road damage reports from the Flask backend.
 
-const BASE_URL = "http://127.0.0.1:5000";
+// const BASE_URL = "http://127.0.0.1:5000";
+const API_URL = import.meta.env.VITE_API_URL;
 
 /**
  * Fetch all notifications sorted by priority (HIGH first) and timestamp.
